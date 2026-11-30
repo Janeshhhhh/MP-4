@@ -15,10 +15,11 @@
 #output
 
 
-<img width="1022" height="730" alt="Screenshot 2026-11-29 124100" src="https://github.com/user-attachments/assets/2882fe30-dadb-4c30-9171-701103e146d1" />
 
 
 
+
+<img width="1175" height="816" alt="image" src="https://github.com/user-attachments/assets/7c3d54d4-acf8-4dc2-95de-f1879fcf4923" />
 
 
 
