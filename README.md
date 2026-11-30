@@ -19,7 +19,8 @@
 
 
 
-<img width="1175" height="816" alt="image" src="https://github.com/user-attachments/assets/7c3d54d4-acf8-4dc2-95de-f1879fcf4923" />
+<img width="1096" height="772" alt="image" src="https://github.com/user-attachments/assets/80f3c7e9-7ac8-4ebd-8f5b-66b04819b78e" />
+
 
 
 
