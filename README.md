@@ -18,7 +18,7 @@
 
 
 
-<img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/c9b7990a-103f-4814-bacb-3a62cb526d3d" />
+<img width="2482" height="1755" alt="Janesh edm model_page-0001" src="https://github.com/user-attachments/assets/85949005-f46f-4bb1-95e1-01201b9541c2" />
 
 
 
